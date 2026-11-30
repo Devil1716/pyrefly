@@ -146,9 +146,9 @@ If your blog was originally posted on another site, you can add a canonical url 
 ## Deployment
 
 The website is currently deployed on a daily basis (14 UTC) to pyrefly.org. You can also choose to manually run this if needed.
-It is triggered by the [deploy website workflow](https://github.com/pyrefly-org/pyrefly/actions/workflows/publish_website.yml), which first [builds and test the website](https://github.com/pyrefly-org/pyrefly/actions/workflows/ci_website.yml).
+It is triggered by the [deploy website workflow](https://github.com/pyrefly-org/pyrefly/actions/workflows/publish_website.yml), which first [builds and tests the website](https://github.com/pyrefly-org/pyrefly/actions/workflows/ci_website.yml).
 
-For details on how to manually trigger a github workflow, see [this link](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-workflow-runs/manually-running-a-workflow).
+For details on how to manually trigger a GitHub workflow, see [this link](https://docs.github.com/en/actions/managing-workflow-runs-and-deployments/managing-workflow-runs/manually-running-a-workflow).
 
 ## Rollback
 
