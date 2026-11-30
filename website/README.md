@@ -16,7 +16,7 @@ It is a combination of static content (built using [Docusaurus 2](https://docusa
 - Install [nodejs](https://nodejs.org/en/download)
 - Install yarn:
     - For mac: `brew install yarn`
-    - Folr CentOS `sudo dnf install yarn`
+    - For CentOS: `sudo dnf install yarn`
 
 ### Install dependencies:
 
