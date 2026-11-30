@@ -13,7 +13,7 @@ It is a combination of static content (built using [Docusaurus 2](https://docusa
         - Install [homebrew](https://brew.sh/`)
         - `brew install llvm` ([source](https://github.com/briansmith/ring/issues/1824))
     - For CentOS: `sudo dnf install clang`
-- Install [nodejs](https://nodejs.org/en/download)
+- Install [Node.js](https://nodejs.org/en/download)
 - Install yarn:
     - For mac: `brew install yarn`
     - For CentOS: `sudo dnf install yarn`
