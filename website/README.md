@@ -115,10 +115,10 @@ The Pyrefly website uses Docusaurus v2, which has a built in blog feature. The b
     ---
     title: My Blog # the title of your blog post
     description: This is my first blog! # a short description of your blog post
-    slug: my-first-blog # what you want to url to be
+    slug: my-first-blog # what you want the URL to be
     authors: jmarcey # your author name from the authors.yml file, for multiple authors, use a comma separated list [author1, author2]
     tags: [hello, python] # a list of tags for your blog post
-    image: https://i.imgur.com/mErPwqL.png #the image to be used for preview links
+    image: https://i.imgur.com/mErPwqL.png # the image to be used for preview links
     hide_table_of_contents: false # set to true to hide the table of contents
     ---
 
