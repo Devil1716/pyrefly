@@ -159,5 +159,5 @@ The internal docs page is deployed whenever a diff that touches the site lands. 
 
 ## Logging
 
-To debug logging, you can use the chrome extension [google analytics debugger](https://chromewebstore.google.com/detail/google-analytics-debugger/jnkmfdileelhofjcijamephohjechhna) to see events logged to google analytics. Note that for events to be logged, you need to not be in development mode, which can be done using `yarn build` and
+To debug logging, you can use the Chrome extension [Google Analytics Debugger](https://chromewebstore.google.com/detail/google-analytics-debugger/jnkmfdileelhofjcijamephohjechhna) to see events logged to Google Analytics. Note that for events to be logged, you need to not be in development mode, which can be done using `yarn build` and
 `yarn serve` instead of `yarn start`.
