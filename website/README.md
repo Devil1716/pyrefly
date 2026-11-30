@@ -133,7 +133,7 @@ The Pyrefly website uses Docusaurus v2, which has a built in blog feature. The b
 
 4. Save your file and run `yarn start` to see your blog post in the website. Check that everything renders correctly.
 
-### Adding a canonical url
+### Adding a canonical URL
 
 If your blog was originally posted on another site, you can add a canonical url to the metadata of your blog post. This will allow search engines to know that this is a duplicate of the original post, and will help with SEO. To do this you need to manually add a `<head>` tag into your blog post file ([source](https://github.com/facebook/docusaurus/issues/2603)). For example:
 
