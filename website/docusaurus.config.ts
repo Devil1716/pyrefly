@@ -527,7 +527,7 @@ const config: Config = {
                             href: 'https://discord.gg/Cf7mFQtW7W',
                         },
                         {
-                            label: 'Open a Github issue',
+                            label: 'Open a GitHub issue',
                             href: 'https://github.com/pyrefly-org/pyrefly',
                         },
                         {
