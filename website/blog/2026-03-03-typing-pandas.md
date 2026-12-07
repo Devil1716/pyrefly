@@ -11,7 +11,7 @@ At time of writing, pandas is one of the most widely used Python libraries. It i
 
 In order to improve the developer experience for pandas' users across the ecosystem, we at Quansight Labs (with support from the Pyrefly team at Meta) decided to focus on improving pandas' typing. Why? Because better type hints mean:
 
-- More accurate and useful auto-completions from VSCode / PyCharm / NeoVIM / Positron / other IDEs.
+- More accurate and useful auto-completions from VS Code / PyCharm / Neovim / Positron / other IDEs.
 - More robust pipelines, as some categories of bugs can be caught without even needing to execute your code.
 
 By supporting the pandas community, pandas' public API is now type-complete (as measured by Pyright), up from 47% when we started the effort last year. We'll tell the story of how it happened - but first, we need to talk more about type completeness, and how we measure it.
