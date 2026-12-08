@@ -73,13 +73,13 @@ The Pyrefly team and our open-source community are continuously working on impro
 
 ## **How to add Pyrefly to your IDE**
 
-Pyrefly can be used in a range of IDEs, including standard GUI editors like **VSCode** or **Pycharm**, terminal editors like **Neovim** or **Emacs**, and AI editors like **Cursor** or **Windsurf**. You can check out the full list of supported IDEs in the [Pyrefly IDE docs](https://pyrefly.org/en/docs/IDE/).
+Pyrefly can be used in a range of IDEs, including standard GUI editors like **VS Code** or **PyCharm**, terminal editors like **Neovim** or **Emacs**, and AI editors like **Cursor** or **Windsurf**. You can check out the full list of supported IDEs in the [Pyrefly IDE docs](https://pyrefly.org/en/docs/IDE/).
 
 For GUI editors, setup is pretty straightforward and generally follows the same steps:
 
 1. Search for “pyrefly” in the appropriate extension marketplace for your IDE and install it
 2. Open any Python file and the extension will activate automatically
-3. **Note**: if using an editor other than VSCode you may need to uninstall the default Python LSP in your editor. You can do this by opening your extension settings and setting `"Language Server: None"`
+3. **Note**: if using an editor other than VS Code you may need to uninstall the default Python LSP in your editor. You can do this by opening your extension settings and setting `"Language Server: None"`
 4. **Optional**: we recommend all developers use a typechecker as part of their regular software development process, however we know that type errors in your IDE can be noisy, so the type errors feature is not turned on by default if you don't have a `pyrefly.toml` (from `pyrefly init`). If you DO want type errors to show up in your editor everywhere (as red squiggles), you should update your extension settings to include `"python.pyrefly.displayTypeErrors": "force-on"`
 
 ![](./blog_imgs/ide-settings.png)
