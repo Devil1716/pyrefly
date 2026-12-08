@@ -26,7 +26,7 @@ Ready to dive in? The [official Pyrefly website](https://pyrefly.org/) has all t
 
 - [Install](https://pyrefly.org/en/docs/installation/) Pyrefly on the command-line: pip install pyrefly.
 - [Migrate your existing type checker configuration to Pyrefly](https://pyrefly.org/en/docs/migrating-to-pyrefly/).
-- Enhance Your IDE: Download the [Pyrefly extension for VSCode](https://marketplace.visualstudio.com/items?itemName=meta.pyrefly) and enjoy a lightning fast IDE experience from starter projects to monorepos.
+- Enhance Your IDE: Download the [Pyrefly extension for VS Code](https://marketplace.visualstudio.com/items?itemName=meta.pyrefly) and enjoy a lightning fast IDE experience from starter projects to monorepos.
 - Leave feedback for us on [GitHub](https://github.com/pyrefly-org/pyrefly/issues).
 
 ## Why we built Pyrefly
@@ -53,7 +53,7 @@ Some [Python programs are typed](https://engineering.fb.com/2024/12/09/developer
 
 ### Open source
 
-Python is open source, and hugely popular. The [Python typing specification](https://typing.python.org/en/latest/spec/) is open source, which made Pyrefly vastly easier to develop. Many of the libraries Meta contributes to are open source,( e.g., [PyTorch](https://pytorch.org/)).
+Python is open source, and hugely popular. The [Python typing specification](https://typing.python.org/en/latest/spec/) is open source, which made Pyrefly vastly easier to develop. Many of the libraries Meta contributes to are open source (e.g., [PyTorch](https://pytorch.org/)).
 
 Pyrefly is also open source, [available on GitHub](https://github.com/pyrefly-org/pyrefly/) under the [MIT license](https://github.com/pyrefly-org/pyrefly/blob/main/LICENSE), and we encourage [pull requests](https://github.com/pyrefly-org/pyrefly/pulls) and [issue reports](https://github.com/pyrefly-org/pyrefly/issues). We also have a [Discord channel](https://discord.gg/Cf7mFQtW7W) for more free flowing discussions. We would love to build a community around Pyrefly.
 
