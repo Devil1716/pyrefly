@@ -1,6 +1,6 @@
 ---
 title: Introducing Pyrefly - A new type checker and IDE experience for Python
-description: Today we are announcing an alpha version of Pyrefly, an open source Python typechecker and IDE extension crafted in Rust
+description: Today we are announcing an alpha version of Pyrefly, an open source Python type checker and IDE extension crafted in Rust
 slug: introducing-pyrefly
 authors: [pyreflyteam]
 tags: [typechecking, news]
@@ -14,7 +14,7 @@ hide_table_of_contents: false
 
 ![Pyrefly Intro](./blog_imgs/pyrefly_intro.webp)
 
-Today we are announcing an alpha version of Pyrefly, an open source Python typechecker and IDE extension crafted in Rust. Pyrefly is a static type checker that analyzes Python code to ensure type consistency and help you catch errors throughout your codebase before your code runs. It also supports IDE integration and CLI usage to give you flexibility in how you incorporate it into your workflow.
+Today we are announcing an alpha version of Pyrefly, an open source Python type checker and IDE extension crafted in Rust. Pyrefly is a static type checker that analyzes Python code to ensure type consistency and help you catch errors throughout your codebase before your code runs. It also supports IDE integration and CLI usage to give you flexibility in how you incorporate it into your workflow.
 
 <!-- truncate -->
 
