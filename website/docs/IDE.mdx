@@ -12,7 +12,7 @@ description: How to add Pyrefly Language Server and Typechecking to your IDE
  */}
 
 # Add Pyrefly to your IDE
-Pyrefly seamlessly integrates into IDEs with our [VSCode](https://marketplace.visualstudio.com/items?itemName=meta.pyrefly) and [OpenVSX](https://open-vsx.org/extension/meta/pyrefly) extensions. For other editors like vim/emacs, see [other editors](#other-editors).
+Pyrefly seamlessly integrates into IDEs with our [VS Code](https://marketplace.visualstudio.com/items?itemName=meta.pyrefly) and [OpenVSX](https://open-vsx.org/extension/meta/pyrefly) extensions. For other editors like Vim/Emacs, see [other editors](#other-editors).
 
 To see what features are supported by the IDE extension, see the [Supported Features page](../IDE-features).
 
@@ -106,9 +106,9 @@ Type checking itself is still per folder — the extension tells the server whic
 
 To run a different Pyrefly version for your workspace, change the interpreter for the first folder, or set `pyrefly.lspPath` explicitly.
 
-### VSCode Extension Settings
+### VS Code Extension Settings
 
-The following configuration options are IDE-specific and exposed as VSCode settings:
+The following configuration options are IDE-specific and exposed as VS Code settings:
 
 #### `python.pyrefly.typeCheckingMode`
 
@@ -159,7 +159,7 @@ Controls diagnostic scope. `openFilesOnly` checks open files. `workspace` publis
 
 **Type:** boolean &nbsp; **Default:** `false`
 
-If true, Pyrefly will not provide IDE services like completions, hover, definition, etc. Type errors are controlled separately via [`disableTypeErrors`](#pythonpyreflydisabletypeerrors) and [`typeCheckingMode`](#pythonpyreflytypecheckingmode). Set to `true` to keep type errors from Pyrefly unchanged but use VSCode's Python extension for everything else.
+If true, Pyrefly will not provide IDE services like completions, hover, definition, etc. Type errors are controlled separately via [`disableTypeErrors`](#pythonpyreflydisabletypeerrors) and [`typeCheckingMode`](#pythonpyreflytypecheckingmode). Set to `true` to keep type errors from Pyrefly unchanged but use VS Code's Python extension for everything else.
 
 #### `python.pyrefly.disabledLanguageServices`
 
