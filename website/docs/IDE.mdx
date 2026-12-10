@@ -265,15 +265,15 @@ Controls whether comment section folding ranges are included in the editor. When
 
 **Type:** string
 
-This is a setting from the [Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python). If the Python extension is installed, [selecting an interpreter](https://code.visualstudio.com/docs/python/environments) supplies the interpreter Pyrefly uses to type check your project unless your Pyrefly configuration explicitly selects an interpreter or sets `skip-interpreter-query`. Explicit `python-version`, `python-platform`, and `site-packages-path` settings still take precedence over values queried from that interpreter. `python.defaultInterpreterPath` will override the default interpreter selected by VSCode for your workspace.
+This is a setting from the [Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python). If the Python extension is installed, [selecting an interpreter](https://code.visualstudio.com/docs/python/environments) supplies the interpreter Pyrefly uses to type check your project unless your Pyrefly configuration explicitly selects an interpreter or sets `skip-interpreter-query`. Explicit `python-version`, `python-platform`, and `site-packages-path` settings still take precedence over values queried from that interpreter. `python.defaultInterpreterPath` will override the default interpreter selected by VS Code for your workspace.
 
 ### LSP `initializationOptions`
 
-When used with non-VSCode editors, the options above can also be configured by sending them via `initializationOptions` in the LSP [initialization](https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/#initialize) request.
+When used with non-VS Code editors, the options above can also be configured by sending them via `initializationOptions` in the LSP [initialization](https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/#initialize) request.
 
-The keys are the VSCode setting names with the leading `python.` stripped, so `python.pyrefly.typeCheckingMode` becomes `pyrefly.typeCheckingMode` and `python.analysis.importFormat` becomes `analysis.importFormat`. `analysis` is also accepted under `pyrefly` (`pyrefly.analysis.importFormat`) — the two are equivalent. Everything is optional; omitted keys keep their defaults.
+The keys are the VS Code setting names with the leading `python.` stripped, so `python.pyrefly.typeCheckingMode` becomes `pyrefly.typeCheckingMode` and `python.analysis.importFormat` becomes `analysis.importFormat`. `analysis` is also accepted under `pyrefly` (`pyrefly.analysis.importFormat`) — the two are equivalent. Everything is optional; omitted keys keep their defaults.
 
-Two exceptions: `commentFoldingRanges` sits at the top level rather than under `pyrefly`, and `pyrefly.pyreflyExecutable` / `pyrefly.lspPath` / `pyrefly.lspArguments` / `pyrefly.trace.server` have no `initializationOptions` equivalent at all — they tell the VSCode extension how to launch the server, which your client already does itself.
+Two exceptions: `commentFoldingRanges` sits at the top level rather than under `pyrefly`, and `pyrefly.pyreflyExecutable` / `pyrefly.lspPath` / `pyrefly.lspArguments` / `pyrefly.trace.server` have no `initializationOptions` equivalent at all — they tell the VS Code extension how to launch the server, which your client already does itself.
 
 The example shows the main settings and their default values:
 ```json
@@ -332,7 +332,7 @@ The example shows the main settings and their default values:
 
 #### Keys not covered above
 
-Every other key means exactly what the same-named [VSCode setting](#vscode-extension-settings) means. These ones aren't in that list — either because they have no VSCode counterpart, or because they're inherited from Pylance's settings rather than being Pyrefly's own.
+Every other key means exactly what the same-named [VS Code setting](#vs-code-extension-settings) means. These ones aren't in that list — either because they have no VS Code counterpart, or because they're inherited from Pylance's settings rather than being Pyrefly's own.
 
 ##### `pythonPath`
 
@@ -498,7 +498,7 @@ Support for other editors is community-driven. If you would like to set this up,
 
 ### Antigravity, Windsurf, Cursor and Kiro
 
-You can use Pyrefly in your favorite AI editor that supports [OpenVSX](https://open-vsx.org/extension/meta/pyrefly) extensions. Search for "Pyrefly" in the extension marketplace and install it. Similar to VSCode, Pyrefly will automatically activate when you open a Python file.
+You can use Pyrefly in your favorite AI editor that supports [OpenVSX](https://open-vsx.org/extension/meta/pyrefly) extensions. Search for "Pyrefly" in the extension marketplace and install it. Similar to VS Code, Pyrefly will automatically activate when you open a Python file.
 
 To avoid conflicts, you should disable other Python language servers by either setting "Language Server: None" in the extension settings or by disabling the Pyright or BasedPyright extensions.
 
