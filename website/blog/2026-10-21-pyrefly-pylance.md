@@ -49,7 +49,7 @@ Click **Switch to Pyrefly** and Pylance will activate Pyrefly as your diagnostic
 
 ### Manual setup via settings
 
-You can also switch at any time through the Visual Studio Code Settings UI. You can paste `vscode://settings/python.analysis.enableExternalTypeServer` into any browser to open up the appropriate setting.
+You can also switch at any time through the VS Code Settings UI. You can paste `vscode://settings/python.analysis.enableExternalTypeServer` into any browser to open up the appropriate setting.
 
 Under **Python > Analysis: Diagnostics Source**, you will find a dropdown with three options:
 
