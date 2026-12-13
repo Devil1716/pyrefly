@@ -41,7 +41,7 @@ TSP support with Pyrefly is available to all VS Code users now. The following se
 
 When you open a workspace, Pylance checks your Python environments for a Pyrefly installation. If it finds one, whether installed in your virtual environment or indicated by a `pyrefly.toml` or `[tool.pyrefly]` configuration in your project, you will see a notification:
 
-*Pyrefly was found in your Python environment. Would you like to use it as your source of diagnostics in Visual Studio Code?*
+*Pyrefly was found in your Python environment. Would you like to use it as your source of diagnostics in VS Code?*
 
 ![Pylance notification offering to switch to Pyrefly](./blog_imgs/pylance-switch-notification.png)
 
