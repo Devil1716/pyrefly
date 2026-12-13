@@ -91,10 +91,10 @@ In comparison, if you’re using type hints in conjunction with a typechecking t
 def add_numbers(a: int, b: int) -> int:
   return a + b
 ...
-add_numbers(3, "4")  # a typechecker will catch this error at time of writing
+add_numbers(3, "4")  # a type checker will catch this error at time of writing
 ```
 
-Using a typechecker to highlight these types of errors also ensures you can catch an error like this even if you’ve missed this code path in your unit tests.
+Using a type checker to highlight these types of errors also ensures you can catch an error like this even if you’ve missed this code path in your unit tests.
 
 ### Typed code is self-documenting
 
@@ -128,7 +128,7 @@ def calculate_stats(data: list[float], weights: list[float]) -> tuple[float, int
     return avg, len(data)
 ```
 
-I know I know \- ideally all developers should be adding clear docstrings with every function they write, but we know in reality it doesn’t always shape up that way\! Adding type hints is quicker than writing a typical docstring, won’t go stale (if enforced using a typechecker) and is better than no documentation at all. Modern Python typecheckers also have [IDE extensions](https://pyrefly.org/en/docs/IDE/) that include autocomplete functionality to make life easier.
+I know I know \- ideally all developers should be adding clear docstrings with every function they write, but we know in reality it doesn’t always shape up that way\! Adding type hints is quicker than writing a typical docstring, won’t go stale (if enforced using a type checker) and is better than no documentation at all. Modern Python type checkers also have [IDE extensions](https://pyrefly.org/en/docs/IDE/) that include autocomplete functionality to make life easier.
 
 ### Typed Python helps you scale from proof-of-concept to production-ready
 
@@ -138,7 +138,7 @@ For example, say there is a team of data scientists that has just published thei
 
 ## Get Started with Typed Python today\!
 
-So now you know what typed python is and why you should be doing it, how can you actually get started adding types to your code?
+So now you know what typed Python is and why you should be doing it, how can you actually get started adding types to your code?
 
 ### Step 0 \- start early\!
 
@@ -149,15 +149,15 @@ As we’ve mentioned before, one of the great benefits of Python is that its dyn
 
 ### Step 1 \- install a type checker
 
-Choose and install a type checker that fits your needs. Typecheckers leverage the code annotations you write to provide important errors and warnings to ensure your codebase is type safe.
+Choose and install a type checker that fits your needs. Type checkers leverage the code annotations you write to provide important errors and warnings to ensure your codebase is type safe.
 
 At Meta, we recommend [Pyrefly](https://pyrefly.org/), our new open-source type checker built in Rust. Pyrefly is designed to scale from small projects to massive codebases incredibly fast, while providing excellent developer experience. Read the [Pyrefly documentation](https://pyrefly.org/en/docs/) to understand configuration options and best practices, then start adding simple type hints to new functions before gradually working your way up to more complex scenarios.
 
 Weighing up the options? [Compare mypy, Pyright, and Pyrefly](https://pyrefly.org/en/docs/compare/) walks through how the three differ. If you already run a type checker, you can move across without rewriting your configuration by hand: see [migrating from mypy](https://pyrefly.org/en/docs/migrating-from-mypy/) or [migrating from Pyright](https://pyrefly.org/en/docs/migrating-from-pyright/).
 
-You should also consider working with a typechecker that [supports IDE integration](https://pyrefly.org/en/docs/IDE/) to get real-time feedback as you write code. Pyrefly provides extensions for editors like VS Code, PyCharm, and Vim which will highlight errors and provide autocomplete suggestions based on your type annotations.
+You should also consider working with a type checker that [supports IDE integration](https://pyrefly.org/en/docs/IDE/) to get real-time feedback as you write code. Pyrefly provides extensions for editors like VS Code, PyCharm, and Vim which will highlight errors and provide autocomplete suggestions based on your type annotations.
 
-Adding your typechecker to your CI processes is also valuable for maintaining code quality at scale. You can [configure your CI/CD pipeline to run type checking](https://pyrefly.org/en/docs/installation/#add-pyrefly-to-ci) on every pull request, treating type errors as build failures.
+Adding your type checker to your CI processes is also valuable for maintaining code quality at scale. You can [configure your CI/CD pipeline to run type checking](https://pyrefly.org/en/docs/installation/#add-pyrefly-to-ci) on every pull request, treating type errors as build failures.
 
 ### Step 2 \- make use of resources to get better at typing
 
@@ -165,7 +165,7 @@ Typing is one of those skills that gets better the more you practice it in your 
 
 - Official [Python typing](https://docs.python.org/3/library/typing.html) documentation \- The typing module docs provide comprehensive coverage of all available types
 - [PEP 484 and related PEPs](https://pyrefly.org/en/docs/python-features-and-peps/) \- Understanding the foundational specifications helps you grasp the "why" behind typing decisions
-- Documentation for your chosen typechecker, e.g. [Pyrefly Docs on learning typing](https://pyrefly.org/en/docs/typing-for-python-developers/)
+- Documentation for your chosen type checker, e.g. [Pyrefly Docs on learning typing](https://pyrefly.org/en/docs/typing-for-python-developers/)
 - Join community forums and get support, e.g. [Pyrefly Discord](https://discord.gg/Cf7mFQtW7W), [Typing Discourse](https://discuss.python.org/c/typing)
 
 ## Conclusion
