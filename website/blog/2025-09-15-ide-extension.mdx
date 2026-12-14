@@ -20,7 +20,7 @@ The challenges of managing ever-growing codebases are hardly new. As far back as
 
 <!-- truncate -->
 
-But what you may not have thought about before is that scaling project size presents a real challenge for your IDE: how do you keep code navigation tools responsive and reliable when the codebase keeps expanding? In this blog, we’ll explore this challenge and introduce you to Pyrefly \- a scalable language server and typechecker designed to keep your Python development experience smooth and snappy at scale.
+But what you may not have thought about before is that scaling project size presents a real challenge for your IDE: how do you keep code navigation tools responsive and reliable when the codebase keeps expanding? In this blog, we’ll explore this challenge and introduce you to Pyrefly \- a scalable language server and type checker designed to keep your Python development experience smooth and snappy at scale.
 
 ## **Background \- What is a Language Server and Why Does It Matter?**
 
@@ -80,7 +80,7 @@ For GUI editors, setup is pretty straightforward and generally follows the same 
 1. Search for “pyrefly” in the appropriate extension marketplace for your IDE and install it
 2. Open any Python file and the extension will activate automatically
 3. **Note**: if using an editor other than VS Code you may need to uninstall the default Python LSP in your editor. You can do this by opening your extension settings and setting `"Language Server: None"`
-4. **Optional**: we recommend all developers use a typechecker as part of their regular software development process, however we know that type errors in your IDE can be noisy, so the type errors feature is not turned on by default if you don't have a `pyrefly.toml` (from `pyrefly init`). If you DO want type errors to show up in your editor everywhere (as red squiggles), you should update your extension settings to include `"python.pyrefly.displayTypeErrors": "force-on"`
+4. **Optional**: we recommend all developers use a type checker as part of their regular software development process, however we know that type errors in your IDE can be noisy, so the type errors feature is not turned on by default if you don't have a `pyrefly.toml` (from `pyrefly init`). If you DO want type errors to show up in your editor everywhere (as red squiggles), you should update your extension settings to include `"python.pyrefly.displayTypeErrors": "force-on"`
 
 ![](./blog_imgs/ide-settings.png)
 
