@@ -14,7 +14,7 @@ We’re excited to share that experimental support for Pydantic is now available
 
 <!-- truncate -->
 
-Supporting third-party packages like Pydantic in a language server or type checker is a non-trivial challenge. Unlike the Python standard library, third-party packages may introduce their own conventions, dynamic behaviors, and runtime logic that can be difficult to analyze statically. Many type checkers either require plugins (like Mypy’s Pydantic plugin) or offer only limited support for these types of projects. At the time of writing, Mypy is currently the only other major typechecker that provides robust support for Pydantic.
+Supporting third-party packages like Pydantic in a language server or type checker is a non-trivial challenge. Unlike the Python standard library, third-party packages may introduce their own conventions, dynamic behaviors, and runtime logic that can be difficult to analyze statically. Many type checkers either require plugins (like Mypy’s Pydantic plugin) or offer only limited support for these types of projects. At the time of writing, Mypy is currently the only other major type checker that provides robust support for Pydantic.
 
 Read on to learn more about how this works and how to get started, or watch the [video](https://www.youtube.com/watch?v=zXYpSQB57YI)!
 
@@ -45,7 +45,7 @@ Using the code above, if you were to create a User instance, Pydantic would auto
 
 So how does Pyrefly work with Pydantic? For this initial experimental support we focused on delivering the following experiences:
 
-- **Understands models and constructs**: Pyrefly supports core Pydantic features, including `BaseModel`, `Field`, `ConfigDict`, as well as model-level configuration. No import errors or pesky red squiggles because your typechecker/language server doesn’t understand what Pydantic is.
+- **Understands models and constructs**: Pyrefly supports core Pydantic features, including `BaseModel`, `Field`, `ConfigDict`, as well as model-level configuration. No import errors or pesky red squiggles because your type checker/language server doesn’t understand what Pydantic is.
 - **Automatic Recognition**: Pyrefly detects Pydantic models and constructs out-of-the-box. There’s no need to install plugins, add configuration files, or tweak settings. You can just write your Pydantic code and Pyrefly will handle the rest.
 - **Static Analysis That Reflects Runtime Logic:** One of the biggest challenges with Pydantic is that much of its validation and type coercion happens at runtime. Pyrefly’s static analysis engine is built to reflect Pydantic’s runtime logic as much as possible, ensuring that what you get in your IDE matches what will happen when your code runs.
 - **Immediate Feedback:** As you write and edit your models, Pyrefly provides instant type errors and warnings. This helps you catch mistakes early, reducing debugging time and improving code quality.
