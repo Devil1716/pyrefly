@@ -33,7 +33,7 @@ Ready to dive in? The [official Pyrefly website](https://pyrefly.org/) has all t
 
 Back in 2017, we embarked on a mission to create a type checker that could handle [Instagram’s massive codebas](https://instagram-engineering.com/web-service-efficiency-at-instagram-with-python-4976d078e366) of typed Python. This mission led to the birth of the [Pyre](https://github.com/facebook/pyre-check) type checker, inspired by the robust designs of [Hack](https://hacklang.org/) and [Flow](https://flow.org/), and written in OCaml to deliver scalable performance.
 
-Over the years, Pyre served us well, but as the type system evolved and the need for typechecking to drive responsive IDE emerged, it was clear that we needed to take a new approach. We explored alternate solutions and leveraged community tools like [Pyright](https://github.com/Microsoft/pyright) for code navigation. But the need for an extensible type checker that can bring code navigation, checking at scale, and exporting types to other services drove us to start over, creating Pyrefly.
+Over the years, Pyre served us well, but as the type system evolved and the need for type checking to drive responsive IDE emerged, it was clear that we needed to take a new approach. We explored alternate solutions and leveraged community tools like [Pyright](https://github.com/Microsoft/pyright) for code navigation. But the need for an extensible type checker that can bring code navigation, checking at scale, and exporting types to other services drove us to start over, creating Pyrefly.
 
 ## The principles behind Pyrefly
 
