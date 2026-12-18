@@ -85,7 +85,7 @@ add_numbers(3, "4")  # Potential error
 
 The above error might be easy to spot when you’re calling the function so close to where you’re defining it, but imagine you’re working across multiple files and/or with many lines of code separating them \- suddenly it’s not so easy\!
 
-In comparison, if you’re using type hints in conjunction with a typechecking tool (such as Pyrefly or MyPy), you can catch this error much earlier \- when you’re actually writing the code, rather than when it fails at runtime:
+In comparison, if you’re using type hints in conjunction with a type checking tool (such as Pyrefly or MyPy), you can catch this error much earlier \- when you’re actually writing the code, rather than when it fails at runtime:
 
 ```py
 def add_numbers(a: int, b: int) -> int:
