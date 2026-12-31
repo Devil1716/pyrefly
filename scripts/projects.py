@@ -126,13 +126,13 @@ def get_mypy_primer_projects() -> list[Project]:
             mypy_cmd=(
                 "{mypy} src/attr/__init__.pyi src/attr/_version_info.pyi src/attr/converters.pyi"
                 " src/attr/exceptions.pyi src/attr/filters.pyi src/attr/setters.pyi"
-                " src/attr/validators.pyi tests/typing_example.py"
+                " src/attr/validators.pyi typing_tests"
             ),
             pyright_cmd="{pyright}",
             pyrefly_cmd=(
                 "{pyrefly} src/attr/__init__.pyi src/attr/_version_info.pyi src/attr/converters.pyi"
                 " src/attr/exceptions.pyi src/attr/filters.pyi src/attr/setters.pyi"
-                " src/attr/validators.pyi tests/typing_example.py"
+                " src/attr/validators.pyi typing_tests"
             ),
             expected_mypy_success=True,
         ),
@@ -448,7 +448,7 @@ def get_mypy_primer_projects() -> list[Project]:
         ),
         Project(
             location="https://github.com/numpy/numpy",
-            pyrefly_cmd="{pyrefly} check --search-path=. numpy/typing/tests/data",
+            pyrefly_cmd="{pyrefly} --search-path=. numpy/typing/tests/data",
             deps=["pytest"],
         ),
         Project(
@@ -682,9 +682,9 @@ def get_mypy_primer_projects() -> list[Project]:
         ),
         Project(
             location="https://github.com/spack/spack",
-            mypy_cmd="{mypy} -p spack -p llnl",
+            mypy_cmd="{mypy} -p spack",
             pyright_cmd="{pyright}",
-            pyrefly_cmd="{pyrefly} lib/spack/llnl lib/spack/spack",
+            pyrefly_cmd="{pyrefly} lib/spack/spack",
             expected_mypy_success=True,
             cost={"mypy": 20, "pyright": 100},
         ),
@@ -1235,9 +1235,9 @@ def get_mypy_primer_projects() -> list[Project]:
         ),
         Project(
             location="https://github.com/bokeh/bokeh",
-            mypy_cmd="{mypy} src release",
+            mypy_cmd="{mypy} src tools/release",
             pyright_cmd="{pyright}",
-            pyrefly_cmd="{pyrefly} src release",
+            pyrefly_cmd="{pyrefly} src tools/release",
             deps=["types-boto", "tornado", "numpy", "jinja2", "selenium"],
             cost={"pyright": 60},
         ),
@@ -1366,9 +1366,9 @@ def get_mypy_primer_projects() -> list[Project]:
         ),
         Project(
             location="https://github.com/pypa/setuptools",
-            mypy_cmd="{mypy} setuptools pkg_resources",
+            mypy_cmd="{mypy} setuptools",
             pyright_cmd="{pyright}",
-            pyrefly_cmd="{pyrefly} setuptools pkg_resources",
+            pyrefly_cmd="{pyrefly} setuptools",
             deps=[
                 "pytest",
                 "filelock",
@@ -1458,9 +1458,11 @@ def get_mypy_primer_projects() -> list[Project]:
         ),
         Project(
             location="https://github.com/narwhals-dev/narwhals",
-            mypy_cmd="{mypy} narwhals tests",
-            pyright_cmd="{pyright} narwhals tests",
-            pyrefly_cmd="{pyrefly} narwhals tests",
+            mypy_cmd="{mypy} src/narwhals tests",
+            pyright_cmd="{pyright} src/narwhals tests",
+            # The Pyrefly config of the project includes only `tests`, so a
+            # project-mode check of `src/narwhals` finds no files.
+            pyrefly_cmd="{pyrefly} 'src/narwhals/**' tests",
             deps=[
                 "pandas-stubs",
                 "pyarrow-stubs",
@@ -1716,9 +1718,9 @@ def get_mypy_primer_projects() -> list[Project]:
         ),
         Project(
             location="https://github.com/hynek/svcs",
-            mypy_cmd="{mypy} src tests/typing",
-            pyright_cmd="{pyright} src tests/typing",
-            pyrefly_cmd="{pyrefly} src tests/typing",
+            mypy_cmd="{mypy} src typing_tests",
+            pyright_cmd="{pyright} src typing_tests",
+            pyrefly_cmd="{pyrefly} src typing_tests",
             deps=["attrs", "flask", "aiohttp", "fastapi", "starlette"],
             expected_mypy_success=True,
             expected_pyright_success=True,
