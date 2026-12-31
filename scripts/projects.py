@@ -380,9 +380,11 @@ def get_mypy_primer_projects() -> list[Project]:
         ),
         Project(
             location="https://github.com/pycqa/isort",
-            mypy_cmd="{mypy} --ignore-missing-imports isort",
-            pyright_cmd="{pyright} isort",
-            pyrefly_cmd="{pyrefly} isort",
+            mypy_cmd="{mypy} --ignore-missing-imports src/isort",
+            pyright_cmd="{pyright} src/isort",
+            # The mypy `packages` (`isort`, `tests`) do not include `src/isort`,
+            # so a project-mode check of `src/isort` finds no files.
+            pyrefly_cmd="{pyrefly} 'src/isort/**'",
             deps=["types-setuptools"],
             expected_mypy_success=True,
         ),
