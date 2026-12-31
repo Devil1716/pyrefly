@@ -37,7 +37,7 @@ lsp-server = "0.10.0"
 lsp_types = { package = "gen-lsp-types", version = "0.11.0", features = ["url"] }
 pyrefly_lsp_test = { path = "../pyrefly_lsp_test" }
 serde = { version = "1.0.230", features = ["derive", "rc"] }
-serde_json = { version = "1.0.157", features = ["alloc", "float_roundtrip", "raw_value", "unbounded_depth"] }
+serde_json = { version = "1.0.158", features = ["alloc", "float_roundtrip", "raw_value", "unbounded_depth"] }
 tempfile = "3.27.0"
 
 [lints]
