@@ -272,7 +272,7 @@ a test captures undesirable behavior. Important points:
   has become stale.
 - **Message length:** Keep the `bug` message concise. For complicated bugs, add
   detailed explanations as comments inside the test body rather than making the
-  marker message very long. If there is an associated Github issue, linking to it
+  marker message very long. If there is an associated GitHub issue, linking to it
   in a comment is often sufficient without paraphrasing the issue in the test.
 
 ### `testcase!` header hygiene
